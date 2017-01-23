@@ -2,4 +2,4 @@ Este repositório objetiva continuar o [**Composer Organizer**](/rasgo-xyz/Compo
 
 Para desenvolver, instale `qt4`, `gdb`, `qtcreator` e `linguist`.
 
-Conheça o último [README.md](../../blob/master-continue/README.md) destinado ao _upstream_.
+Conheça o último [README.md](../blob/master-continue/README.md) destinado ao _upstream_.
